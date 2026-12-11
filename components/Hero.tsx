@@ -21,7 +21,7 @@ export default function Hero() {
 
       <div className="relative mx-auto flex min-h-screen max-w-7xl items-center px-6">
 
-        <div className="grid w-full gap-16 lg:grid-cols-2">
+        <div className="grid w-full gap-10 lg:grid-cols-2 lg:gap-16">
 
           {/* Left */}
 
@@ -76,9 +76,9 @@ export default function Hero() {
 
           {/* Right */}
 
-          <div className="hidden items-center justify-center lg:flex">
+          <div className="flex items-center justify-center">
 
-            <div ref={radar} aria-hidden="true" className="patchroot-radar relative flex aspect-square h-[460px] w-[460px] min-w-[460px] shrink-0 items-center justify-center">
+            <div ref={radar} aria-hidden="true" className="patchroot-radar relative flex aspect-square w-full max-w-[280px] lg:max-w-[460px] items-center justify-center">
 
               <div className="radar-sweep absolute inset-0 rounded-full" />
 
@@ -86,16 +86,15 @@ export default function Hero() {
 
               <div className="absolute inset-0 rounded-full border border-white/10" />
 
-              <div className="absolute inset-10 rounded-full border border-[#E6007E]/20" />
+              <div className="absolute inset-[8.7%] rounded-full border border-[#E6007E]/20" />
 
-              <div className="absolute inset-24 rounded-full border border-[#FF2E93]/30" />
+              <div className="absolute inset-[20.9%] rounded-full border border-[#FF2E93]/30" />
 
-              <div className="relative z-10 flex h-24 w-24 items-center justify-center">
+              <div className="relative z-10 flex size-[20%] items-center justify-center">
 
                 <ShieldCheck
-                  size={90}
                   strokeWidth={2.5}
-                  className="text-[#E6007E] drop-shadow-[0_0_12px_rgba(230,0,126,0.5)]"
+                  className="size-full text-[#E6007E] drop-shadow-[0_0_12px_rgba(230,0,126,0.5)]"
                 />
               </div>
 
