@@ -2,6 +2,7 @@ import {NextIntlClientProvider} from "next-intl";
 import {getMessages} from "next-intl/server";
 import { Metadata } from "next";
 
+import CodeRain from "@/components/CodeRain";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
@@ -134,8 +135,9 @@ export default async function LocaleLayout({
 
             <Navbar />
 
-            <main className="min-h-screen bg-[#080808] pt-20">
-            {children}
+            <main className="pr-shell min-h-screen bg-[#080808] pt-20">
+                <CodeRain />
+                {children}
             </main>
 
             <Footer/>
