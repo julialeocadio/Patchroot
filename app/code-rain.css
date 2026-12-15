@@ -1,0 +1,21 @@
+.pr-shell { position: relative; isolation: isolate; min-height: 100vh; background: #08090b; }
+.pr-code-rain { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.pr-code-rain span {
+  position: absolute;
+  top: 0;
+  white-space: pre;
+  text-align: center;
+  font: 12px/1.55 monospace;
+  color: #38a6a4;
+  mask-image: linear-gradient(transparent, #0006 36%, black);
+  animation: pr-code-fall linear infinite;
+}
+.pr-code-rain b { color: #a7e4de; font-weight: normal; }
+.pr-reading-surface { background: #09090bf7; }
+@keyframes pr-code-fall {
+  from { transform: translateY(-100%); }
+  to { transform: translateY(100vh); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pr-code-rain span { animation-play-state: paused; }
+}
