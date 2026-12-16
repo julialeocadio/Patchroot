@@ -34,7 +34,7 @@ export const team: TeamMember[] = [
     },
     {
         id: "ismael",
-        name: "Ismael HR",
+        name: "Ismael",
         image: "/images/ismael.png",
         roleKey: "ismael.role",
         bioKey: "ismael.bio",
