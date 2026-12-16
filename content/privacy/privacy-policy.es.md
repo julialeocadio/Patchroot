@@ -15,13 +15,13 @@ La entidad o persona física responsable de determinar los fines y los medios de
 **Nombre legal del titular de la actividad:** 67.973.964 JULIA LEOCADIO RODRIGUES  
 **Datos de registro mercantil:** 67.973.964/0001-97  
 **País de establecimiento:** Brasil  
-**Correo electrónico de contacto para asuntos de privacidad:** patchroot.tech@gmail.com  
+**Correo electrónico de contacto para asuntos de privacidad:** info@patchroot.tech  
 
 Si tiene preguntas o desea realizar alguna solicitud relacionada con la privacidad o sus datos personales, póngase en contacto con nosotros a través de la dirección de correo electrónico indicada anteriormente.
 
 Para cualquier consulta, solicitud o duda relacionada con los datos personales, incluidas las solicitudes para ejercer los derechos que le correspondan en virtud de la normativa aplicable en materia de protección de datos, póngase en contacto con nosotros a través de:
 
-**Correo electrónico de contacto para asuntos de privacidad:** patchroot.tech@gmail.com
+**Correo electrónico de contacto para asuntos de privacidad:** info@patchroot.tech
 
 ## 3. Datos personales que recopilamos
 Los datos personales que tratamos dependen de cómo interactúe con PatchRoot.
@@ -179,7 +179,7 @@ El alcance y el ejercicio de estos derechos dependerán de las disposiciones leg
 ### 12.3. Cómo ejercer sus derechos
 Para ejercer un derecho en materia de privacidad o plantear una consulta sobre el tratamiento de sus datos personales, póngase en contacto con nosotros a través de:
 
-**Correo electrónico:** patchroot.tech@gmail.com
+**Correo electrónico:** info@patchroot.tech
 
 Describa su solicitud con suficiente claridad para que podamos comprenderla y evaluarla. Cuando sea necesario y legalmente procedente, podremos solicitar información adicional razonable para verificar su identidad.
 
@@ -208,7 +208,7 @@ Si tiene preguntas, dudas o solicitudes relacionadas con esta Política de Priva
 **PatchRoot**  
 **Titular legal de la actividad:** 67.973.964 JULIA LEOCADIO RODRIGUES  
 **País:** Brasil  
-**Correo electrónico:** patchroot.tech@gmail.com
+**Correo electrónico:** info@patchroot.tech
 
 Esta Política de Privacidad debe leerse conjuntamente con los acuerdos de prestación de servicios, las condiciones contractuales y los avisos de privacidad adicionales que resulten aplicables y que se faciliten en el momento de la recogida de datos.
 

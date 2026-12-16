@@ -16,12 +16,12 @@ The entity or individual responsible for determining the purposes and means of p
 **Legal name of the operator:** 67.973.964 JULIA LEOCADIO RODRIGUES  
 **Business registration details:** 67.973.964/0001-97  
 **Country of establishment:** Brazil  
-**Privacy contact email:** patchroot.tech@gmail.com  
+**Privacy contact email:** info@patchroot.tech  
 
 For privacy-related questions or requests concerning your personal data, contact us using the email address above.
 
 For questions, requests, or concerns regarding personal data, including requests to exercise applicable data protection rights, please contact:  
-**Privacy contact email:** patchroot.tech@gmail.com  
+**Privacy contact email:** info@patchroot.tech  
 
 ## 3. Personal Data We Collect
 The personal data we process depends on how you interact with PatchRoot.
@@ -163,7 +163,7 @@ The scope and exercise of these rights depend on the applicable legal provisions
 ### 12.3. How to Exercise Your Rights
 To exercise a privacy right or ask a question about the processing of your personal data, contact:
 
-**Email:** patchroot.tech@gmail.com
+**Email:** info@patchroot.tech
 
 Please describe your request clearly enough for us to understand and assess it. We may request reasonable additional information to verify your identity where necessary and lawful.
 
@@ -188,7 +188,7 @@ For questions, concerns, or requests concerning this Privacy Policy or your pers
 **PatchRoot**  
 **Legal operator:** 67.973.964 JULIA LEOCADIO RODRIGUES  
 **Country:** Brazil  
-**Email:** patchroot.tech@gmail.com  
+**Email:** info@patchroot.tech  
 
 This Privacy Policy should be read together with any applicable service agreements, contractual terms, and additional privacy notices provided at the point of data collection.
 
