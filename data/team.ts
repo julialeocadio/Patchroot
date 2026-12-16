@@ -14,7 +14,7 @@ export const team: TeamMember[] = [
         image: "/images/julia.png",
         roleKey: "julia.role",
         bioKey: "julia.bio",
-        skills: ["Cybersecurity", "Next.js", "React", "Python"]
+        skills: ["Cybersecurity", "Next.js", "Python", "OWASP"]
     },
     {
         id: "paula",
@@ -30,6 +30,14 @@ export const team: TeamMember[] = [
         image: "/images/juan.png",
         roleKey: "juan.role",
         bioKey: "juan.bio",
-        skills: ["Cybersecurity", "Python", "SQL", "React"]
+        skills: ["Python", "SQL", "React", "Cybersecurity"]
+    },
+    {
+        id: "ismael",
+        name: "Ismael HR",
+        image: "/images/ismael.png",
+        roleKey: "ismael.role",
+        bioKey: "ismael.bio",
+        skills: ["Cybersecurity", "OWASP", "Web application security", "Python"]
     }
 ]

@@ -143,7 +143,11 @@
         },
         "juan": {
             "role": "Developer Specialist",
-            "bio": "Specializes in development, buinding functional solutions with an emphasis on clean code, performance, and security"
+            "bio": "Specializes in development, building functional solutions with an emphasis on clean code, performance, and security."
+        },
+        "ismael": {
+            "role": "Cybersecurity Specialist",
+            "bio": "Specializes in cybersecurity, vulnerability assessment, security testing, and threat mitigation, with an emphasis on data protection and secure practices."
         }
     }
     },

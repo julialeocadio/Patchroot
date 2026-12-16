@@ -144,6 +144,10 @@
         "juan": {
             "role": "Especialista en Desarrollo",
             "bio": "Se especializa en el desarrollo de software, creando soluciones funcionales con especial atención al código limpio, el rendimiento y la seguridad."
+        },
+        "ismael": {
+            "role": "Especialista en Ciberseguridad",
+            "bio": "Se especializa en ciberseguridad, evaluación de vulnerabilidades, pruebas de seguridad y mitigación de amenazas, con especial atención a la protección de datos."
         }
         }
     },
