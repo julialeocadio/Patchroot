@@ -1,5 +1,5 @@
 # Política de Privacidade
-Última atualização: 30 de outubro de 2026
+Última atualização: 15 de dezembro de 2026
 
 ## 1. Introdução
 
@@ -16,12 +16,12 @@ A entidade ou pessoa responsável por determinar as finalidades e os meios do tr
 **Nome legal do responsável pela operação:** 67.973.964 JULIA LEOCADIO RODRIGUES  
 **Dados de registro empresarial:** 67.973.964/0001-97  
 **País de estabelecimento:** Brasil  
-**E-mail para contato sobre privacidade:** info@patchroot.tech
+**E-mail para contato sobre privacidade:** legal@patchroot.tech
 
 Para dúvidas ou solicitações relacionadas à privacidade e aos seus dados pessoais, entre em contato conosco pelo endereço de e-mail informado acima.
 
 Para esclarecimentos, solicitações ou manifestações relacionadas a dados pessoais, incluindo pedidos para exercer os direitos previstos na legislação de proteção de dados aplicável, entre em contato pelo seguinte canal:  
-**E-mail para contato sobre privacidade:** info@patchroot.tech
+**E-mail para contato sobre privacidade:** legal@patchroot.tech
 
 ## 3. Dados Pessoais que Coletamos
 Os dados pessoais que tratamos dependem da forma como você interage com a PatchRoot.
@@ -163,7 +163,7 @@ O alcance e o exercício desses direitos dependem das disposições legais e das
 ### 12.3. Como Exercer Seus Direitos
 Para exercer um direito relacionado à privacidade ou esclarecer dúvidas sobre o tratamento dos seus dados pessoais, entre em contato pelo seguinte canal:
 
-**E-mail:** info@patchroot.tech
+**E-mail:** legal@patchroot.tech
 
 Descreva sua solicitação com clareza suficiente para que possamos compreendê-la e avaliá-la. Quando necessário e permitido por lei, poderemos solicitar informações adicionais razoáveis para verificar sua identidade.
 
@@ -188,7 +188,7 @@ Para dúvidas, preocupações ou solicitações relacionadas a esta Política de
 **PatchRoot**  
 **Responsável legal pela operação:** 67.973.964 JULIA LEOCADIO RODRIGUES  
 **País:** Brasil  
-**E-mail:** info@patchroot.tech
+**E-mail:** legal@patchroot.tech
 
 Esta Política de Privacidade deve ser interpretada em conjunto com quaisquer contratos de prestação de serviços, termos contratuais e avisos de privacidade adicionais aplicáveis, fornecidos no momento da coleta dos dados pessoais.
 
