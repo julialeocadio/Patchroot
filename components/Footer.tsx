@@ -115,7 +115,7 @@ export default function Footer() {
               className="flex items-center gap-3 text-[#B3B3B3] hover:text-white"
             >
               <Mail size={18} />
-              patchroot.tech@gmail.com
+              infor@patchroot.tech
             </a>
 
             <a

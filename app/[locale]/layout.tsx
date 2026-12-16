@@ -1,6 +1,7 @@
 import {NextIntlClientProvider} from "next-intl";
 import {getMessages} from "next-intl/server";
 import { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 
 import CodeRain from "@/components/CodeRain";
 import Navbar from "@/components/Navbar";
@@ -138,6 +139,7 @@ export default async function LocaleLayout({
             <main className="pr-shell min-h-screen bg-[#080808] pt-20">
                 <CodeRain />
                 {children}
+                <Analytics />
             </main>
 
             <Footer/>
