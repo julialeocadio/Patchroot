@@ -29,7 +29,7 @@ export default function TeamSection() {
                 </p>
             </div>
 
-            <div className="mx-auto grid max-w-5xl grid-cols-1 gap-4 lg:grid-cols-2">
+            <div className="mx-auto grid max-w-4xl grid-cols-1 gap-4 lg:grid-cols-2">
                 {team.map((member, index) => (
                     <TeamMemberCard
                         key={member.id}
