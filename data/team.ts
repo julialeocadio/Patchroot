@@ -25,6 +25,14 @@ export const team: TeamMember[] = [
         skills: ["Legal Expertise", "Operations", "Coordination", "Leadership"]
     },
     {
+        id: "melvin",
+        name: "Melvin",
+        image: "/images/melvin.png",
+        roleKey: "melvin.role",
+        bioKey: "melvin.bio",
+        skills: ["Client Relationship", "Sales Operation", "Lead Generation", "Outreach"]
+    },
+    {
         id: "juan",
         name: "Juan Pires Da Silva",
         image: "/images/juan.png",

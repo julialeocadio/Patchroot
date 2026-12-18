@@ -141,6 +141,10 @@
             "role": "Chief Executive Officer & Brazilian-Licensed Lawyer",
             "bio": "Leads business operations, bringing a legal background and expertise in administrative management, and organizational development."
         },
+        "melvin": {
+            "role": "Sales Specialist",
+            "bio": "Speacializes in sales and client relationship management, focusing on understanding client needs."
+        },
         "juan": {
             "role": "Developer Specialist",
             "bio": "Specializes in development, building functional solutions with an emphasis on clean code, performance, and security."

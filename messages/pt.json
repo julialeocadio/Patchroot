@@ -141,6 +141,10 @@
             "role": "Diretora-Executiva (CEO) e Advogada",
             "bio": "Lidera as operações da empresa, trazendo sua formação jurídica e experiência em gestão administra e desenvolvimento organizacional."
         },
+        "melvin": {
+            "role": "Especialista em Vendas",
+            "bio": "Especializa-se em vendas e gestão do relacionamento com clientes, com foco em compreender suas necessidades."
+        },
         "juan": {
             "role": "Especialista em Desenvolvimento",
             "bio": "Especializa-se em desenvolvimento de software, criando soluções funcionais com foco em código limpo, desempenho e segurança."

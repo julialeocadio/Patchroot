@@ -13,7 +13,7 @@ export default function TeamMemberCard({ member, index }: Props) {
     const t = useTranslations("about.team");
 
     return (
-        <article className="group border border-white/10 bg-white/[0.02] p-3 transitions-colors duration-300 hover:border-[#E6007E]/60 sm:p-4">
+        <article className="group flex h-full flex-col border border-white/10 bg-white/[0.02] p-3 transition-colors duration-300 hover:border-[#E6007E]/60 sm:p-4">
             <div className="relative aspect-[4/3] overflow-hidden border border-white/10 bg-[#111116]">
                 {member.image ? (
                     <Image
@@ -39,7 +39,7 @@ export default function TeamMemberCard({ member, index }: Props) {
                 </span>
             </div>
 
-            <div className="px-1 pb-2 pt-5">
+            <div className="flex flex-1 flex-col px-1 pb-2 pt-5">
                 <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#E60007E]">
                     {t(member.roleKey)}
                 </p>
@@ -52,7 +52,7 @@ export default function TeamMemberCard({ member, index }: Props) {
                     {t(member.bioKey)}
                 </p>
 
-                <div className="mt-5 flex flex-wrap gap-2">
+                <div className="mt-auto flex flex-wrap gap-2 pt-5">
                     {member.skills.map((skill) => (
                         <span
                             key={skill}

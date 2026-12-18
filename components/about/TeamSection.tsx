@@ -29,14 +29,24 @@ export default function TeamSection() {
                 </p>
             </div>
 
-            <div className="mx-auto grid max-w-4xl grid-cols-1 gap-4 lg:grid-cols-2">
-                {team.map((member, index) => (
-                    <TeamMemberCard
-                        key={member.id}
-                        member={member}
-                        index={index}
-                    />
+            <div className="mx-auto flex max-w-5xl flex-col gap-4">
+                {/*top cards */}
+               <div className="flex flex-wrap justify-center gap-2 sm:gap-3">
+                {team.slice(0, 2).map((member, index) => (
+                    <div key={member.id} className="w-full max-w-[320px]">
+                        <TeamMemberCard member={member} index={index} />
+                    </div>
                 ))}
+               </div>
+
+               {/*botton cards */}
+               <div className="grid grid-cols-1 justify-items-center gap-4 sm:grid-cols-3">
+                    {team.slice(2).map((member, index) => (
+                        <div key={member.id} className="w-full max-w-[320px]">
+                            <TeamMemberCard member={member} index={index + 2} />
+                        </div>
+                    ))}
+               </div>
             </div>
         </section>
     );
